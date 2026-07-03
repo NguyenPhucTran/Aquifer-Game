@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Water Miner Game</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <h1>💧 Aquifer</h1>
+  <h2>Collect the targeted water amount before the time run out</h2>
+  <div id="difficulty-selector" class="container mt-4 d-flex justify-content-center">
+    <label for="difficulty" class="form-label fw-bold">Difficulty: </label>
+    <select id="difficulty" class="form-select">
+      <option value="easy" selected>Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+  </div>
+  <div id="info" class="fw-bold">
+    Score: 0 | Time: 60 | Target: 10
+  </div>
+  <canvas id="game" width="800" height="500"></canvas>
+
+  <footer>
+    Project Charity Water |
+    <a href="https://www.charitywater.org/" target="_blank"> Website</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
